@@ -1,0 +1,235 @@
+HI SCANNER ENHANCER 1.0.21
+Made for scanner software version 2.1.26.1201. An independent add-on, not made or
+approved by the maker of the scanner software.
+
+INSTALL   Close the scanner software and run "Hi Scanner Enhancer Setup". Windows can
+          warn about an unknown publisher, because the setup program is not signed.
+          Your original desktop shortcut is put away, and one new shortcut starts the
+          scanner software together with the Enhancer. If an update of the scanner
+          software makes its shortcut again, that one is put away at the next start.
+          The Start menu and pinned icons still open the original software.
+
+APPROVAL  The Enhancer works on laptops that its owner approved. The first time you start
+          it, it shows a device code. Send that code to the person who gave you the
+          Enhancer, and paste the approval code you get back. This is asked once: updates
+          keep it. The code works on that laptop only, and can have an end date.
+          Without a code, the original scanner software opens as always.
+
+SETTINGS  Click the gear with the colored plus at the top of the start page, or press
+          Ctrl+Shift+E on any page. After you save, you can restart the
+          scanner software right away or keep editing. Some changes only apply after a
+          restart.
+
+QUICK EXPORT
+          On a case page, click "Quick export", left of the app's own Export button
+          (the software used to call it Output).
+          It repeats the options and folder you last used in the Export window. If there is
+          no saved choice yet, you pick them once and press OK. Warnings and errors are still shown.
+
+          Export always uses the software's own format (PLY, STL or OBJ in a zip file or
+          folder). To choose exocad, 3Shape or another format, turn on "Show Select Type"
+          in the Export tab.
+
+WHATSAPP  Sends the exported case to a dental lab.
+          Add your labs in the Labs tab first: a name, and the WhatsApp number with the
+          country code (Egyptian numbers starting with 01 also work).
+          Then click the green WhatsApp button at the top of a case page. It exports the
+          case like Quick export, opens the chat with the lab, sends the patient name, case
+          type, doctor, delivery date, order list and comments as text, and then the file.
+          Choose the language of that text, Arabic or English, in the Labs tab.
+          With one lab it goes straight to that lab. With more, you pick one first.
+          You can use the WhatsApp program or WhatsApp Web, and keep your choice.
+          WhatsApp must be signed in. It gives other programs no way to attach a file, so
+          the Enhancer pastes and sends it for you: leave the mouse and keyboard alone
+          until it says "Sent". If the right chat does not open, it stops and tells you.
+          The file then stays copied, so you can paste it yourself with Ctrl+V.
+          If the chat already holds a message you did not send, send or delete it first.
+          The Save, Attachment and Email buttons beside it are removed. The software saves
+          a case by itself when you leave it, scan or export.
+
+WINDOW SIZE
+          In the Look tab you can choose how large the windows are, whatever scale
+          Windows uses. The scan page and the trim tool follow it too, from 100% up to the
+          largest size that leaves room for their buttons. At large
+          sizes some buttons can overlap on a small screen.
+
+TRIM TOOL The trim tool and the software's other small 3D tools use your dark mode and
+          accent color too. If one of them closes by itself, it opens with its original
+          look the next time.
+
+HEALTH REPORT CASES
+          The software hides its Export button on these cases. Hi Scanner Enhancer shows it,
+          together with Quick export. You can switch this off in the Cases tab.
+          If the scanner itself is limited or locked, the button stays off.
+          The exocad format needs tooth information, which these cases do not have.
+          Use STL, PLY or OBJ. The software calls these scans suitable for diagnosis
+          only, so check the fit before you use one to make a crown or an appliance.
+
+CHANGE CASE TYPE
+          Click "Change case type" on a case page. Close the scan page first. Cases that
+          were already sent to the cloud can't be changed.
+          Case type: changes any case to health report, restoration, implant,
+          orthodontics or denture, and back, also after it was scanned.
+          - Keep the current scan: the 3D models stay in the case and can be exported.
+            The scan page still opens the case as the type it was scanned with.
+          - Start a new scan: the old scan is moved to a backup folder
+            beside it, with the old type and the time in its name. The old models stay
+            visible until the new scan is made.
+          - Changing the case back to its first type puts the first scan back. If the
+            type stayed the same, choose "Put the original scan back".
+          Backup folders are never deleted by Hi Scanner Enhancer, so they use disk space.
+          Added scan steps: adds a prescan or a scan body step to a restoration or
+          implant case, also after scanning started. Steps can't be removed again,
+          because the scan page deletes the scans of a step that is switched off.
+          After you add a prescan, take the bite again in the prescan step and check
+          that the models line up.
+          Prescan from the scan page: in a restoration or implant case, open the "..."
+          menu at the top and press + beside Prescan. The scan page closes. Answer
+          "Add prescan", and it opens again with the prescan steps.
+          Scan body in a restoration case that was already scanned: choose "Start a new
+          scan" and tick the scan body steps. To keep the current scan, use Additional
+          Scan in the "..." menu of the scan page instead.
+          If you open a changed case with the original software, its scan page can
+          look empty. Close it without scanning and use Hi Scanner Enhancer.
+
+CASES TAB Keep the scan files of health report cases: the software deletes them after
+          7 days, and also cleans old cases by its own setting. This stops both for
+          health report cases, but only when you start Hi Scanner Enhancer. Starting the
+          ORIGINAL software still deletes them. Files already deleted don't come back.
+          Plaque comparison: shows the software's own button on dental plaque cases.
+          Implant without teeth: you can start the scan with no teeth selected, and
+          both arches get a scan body step.
+          Scan body steps in new restoration cases (off at first): the scan page opens
+          these cases like an implant scan, because it has no scan body steps in
+          restoration scans. Add the steps you need from its "..." menu. The case stays
+          a restoration case, but the names of its scan files say implant. Restoration
+          cases that were already scanned don't change.
+          Scan page without the scanner (off at first): when no scanner is found, the scan
+          page opens anyway, without a question, to look at and edit earlier scans. You can't scan this
+          way. If you connect the scanner, the scan page closes and you open it again.
+
+FILE NAMES (Export tab)
+          The rule names the exported file or folder. Files inside it keep the names
+          the software gives them. The default rule is
+          {patient}_{card}_{doctor}_{date}. It puts the patient's full name in the file
+          name. Use {patient3} for only the first 3 letters. Empty fields are left out.
+          If the name already exists, _2 is added.
+
+LOOK      Language (15) is for the Enhancer windows.
+          The case code at the top of the case cards is hidden. A check box shows it again.
+          "Language of the scanner software" puts the software itself in Arabic, either
+          Fusha or Egyptian: the main software, the scan page and the small 3D tools.
+          "Original" goes back to the software's own language. Restart to apply it.
+          These stay in English: brand and material names, and the intraoral camera tool.
+          Printed reports keep the language you chose in the Health report tab.
+          Dark mode and accent color, now also on the tooth charts and the scan page.
+          "Color wheel..." or the colored square next to the color code opens a color
+          wheel. "Pick from the screen" takes a color from anything on the screen.
+          Tooth charts copied into PDF reports keep a light background.
+          The dark background behind the 3D model also appears in pictures taken on
+          the scan page. You can turn off only that background.
+          The colors of the 3D model and of the measuring scales do not change.
+          If the scan page crashes within a minute after opening, it uses its original
+          look once. This is on purpose, in case the new look was the problem.
+          Tools on the left (off at first): swaps the sides of the scan page. The tools go
+          to the left, the scanner preview and the instructions go to the right.
+          You can choose your own splash picture and icon. The icon also shows at the top
+          left of the software and of the scan page.
+
+HEALTH REPORT PDF
+          Choose the color, the picture at the top and the clinic logo in the
+          Health report tab. Changes apply to the next report, no restart is needed.
+          The logo saved in your clinic details is not changed.
+          Choose English and Arabic, Arabic only, or English only. The Arabic is simple
+          Egyptian Arabic. The app itself stays in English. Text you typed or changed yourself is
+          printed as you wrote it. The Arabic uses Google's Noto Sans Arabic font,
+          from the fonts folder. It is not installed in Windows. "Edit the Arabic text..."
+          opens the wording (arabic-report.txt), so you can correct any line.
+          The diagnosis page shows the findings in Arabic too. The case keeps the
+          scanner software's own wording; text you change is saved as you write it.
+          "Quick sharing" sends the summary and the findings in the same languages.
+          The headings of that web page belong to the manufacturer's website and stay
+          in English.
+          Please read the wording once before giving a report to a patient.
+
+LAPTOP    These three options are off until you turn them on.
+          Free space: allows scanning with less than 20 GB free on drive C. It still
+          stops below the limit you choose (5 GB at first). If the drive fills up
+          during a scan, that scan can be lost.
+          Virtual Laptop Charger: scans can start on battery, without the charger
+          warning. This works even if the separate program is not installed. It gives
+          no real power, so scanning can be slower and the battery can run out.
+          Virtual Laptop Charger and Virtual Specs: starts your installed tools and
+          switches them on while Hi Scanner Enhancer is open. They must be installed in
+          their usual folders under C:\Program Files. Virtual Specs always shows 64 GB
+          of memory and an NVIDIA GeForce RTX 4060 (8 GB) while Hi Scanner Enhancer is open.
+          The Diagnose Center shows these values too, and the scan page shows the
+          card's name. Those two work even if Virtual Specs is not installed. The scan
+          page still works with the real card.
+          Every program on the laptop sees them while they are on. They do not add
+          real power, memory or graphics speed, so a scan can still slow down or stop,
+          and the battery can still run out.
+          If Hi Scanner Enhancer is closed by force, they may stay on. Turn them off in
+          their own windows. Those windows may show an old on/off status.
+
+STORAGE   Moves the scanner data (cases, scans, patient list) to the folder
+          "Hi Scanner Linked Data" on another drive, and leaves a link in its old place
+          (C:\ProgramData\3dscanner), so the software works as before. Based on
+          HiScanner_Reallocation v2.3 by Dr Ahmad Adel. The tab shows if the data was
+          moved before, also with that tool.
+          The software closes, a window shows each step, and the software starts again.
+          Every file is copied and compared before the old folder is deleted. If a file
+          can't be copied, or you press Stop, everything stays where it was.
+          You can move the data back to drive C or to another drive in the same way.
+          Use a drive that is always connected. A copy on another drive is not a backup.
+
+VERSION   Shows the version of the Enhancer and if it fits your scanner software. After
+          an update of the scanner software you are asked once before it starts.
+          Updates come from github.com/ahmadadelz1/hi-scanner-enhancer. Nothing is
+          installed until you click. The check once a day can be switched off.
+
+UNDO      1. Close the software. If you moved the scanner data and want it back on
+             drive C, do that first (Storage). It also works if you leave it.
+             Change converted cases back to their first type (Change case type), or keep
+             your settings when the uninstaller asks. The notes needed for that are in
+             the cases folder.
+          2. Uninstall "Hi Scanner Enhancer" in Windows Settings > Apps. Your original
+             desktop shortcut comes back.
+          No file in C:\Program Files\3dscanner is changed.
+          Like the original, the app saves your last export choice and, on NVIDIA
+          laptops, may add a Windows graphics preference for the program it runs from.
+          That leftover entry is harmless. You can remove it under
+          Settings > System > Display > Graphics.
+
+PROBLEMS  Hold Shift while starting to open the original software instead.
+          Details are written to enhanced.log. The log can contain error text.
+          After a software update, try it on a test case first.
+
+OTHER PEOPLE'S CODE
+          0Harmony.dll is Harmony 2.3.3 (MIT license, 0Harmony-LICENSE.txt).
+          The WhatsApp button uses Roemer's UIAutomation-Interop definitions (MIT license,
+          text at the end of this file).
+          fonts holds Noto Sans Arabic (SIL Open Font License, license file inside).
+
+UIAUTOMATION-INTEROP LICENSE
+          MIT License
+
+          Copyright (c) 2019 Roman
+
+          Permission is hereby granted, free of charge, to any person obtaining a copy
+          of this software and associated documentation files (the "Software"), to
+          deal in the Software without restriction, including without limitation the
+          rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+          sell copies of the Software, and to permit persons to whom the Software is
+          furnished to do so, subject to the following conditions:
+
+          The above copyright notice and this permission notice shall be included in
+          all copies or substantial portions of the Software.
+
+          THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+          IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+          FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+          AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+          LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+          FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+          IN THE SOFTWARE.

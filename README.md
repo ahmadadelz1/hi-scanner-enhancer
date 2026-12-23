@@ -1,0 +1,141 @@
+<p align="center"><img src="pictures/icon.png" width="110" alt=""></p>
+<h1 align="center">Hi Scanner Enhancer</h1>
+<p align="center">Extra features for the Hi Scanner dental scanning software on Windows.<br>
+Dark mode, one-click export, Arabic health reports, and more.</p>
+<p align="center"><b><a href="https://github.com/ahmadadelz1/hi-scanner-enhancer/releases/latest">Download the latest version</a></b></p>
+
+![The case page before and after, with dark mode and a purple accent color](pictures/before-after.png)
+
+## What is it?
+
+Hi Scanner Enhancer is a small add-on. You keep using the same scanner software, with more options inside it.
+
+- It does **not** change the scanner software's own files.
+- You can uninstall it at any time. The original desktop shortcut comes back.
+- You choose what to turn on. Open the settings with the gear and colored plus at the top of the start page.
+
+![The gear with the colored plus on the start page](pictures/start-page-gear.png)
+
+## What can it do?
+
+### Make it look the way you like
+
+<img src="pictures/settings-look.png" width="480" alt="The Look tab"> <img src="pictures/color-wheel.png" width="200" alt="The color wheel">
+
+- Dark mode, also on the scan page, the tooth chart and the trim tool
+- Any accent color, from the color wheel or picked from your screen
+- Your own splash screen and icon
+- Larger or smaller windows, whatever scale Windows uses
+- The scan page tools on the left or on the right
+- The whole software in Arabic: Fusha or Egyptian
+
+### Export with one click
+
+![The new buttons on the case page](pictures/case-page-buttons.png)
+
+**Quick export** repeats the export options you used last time. Your files get clear names by themselves, for example `Jane-Example_10025_Dr-Smith_20261223.zip`.
+
+<img src="pictures/settings-export.png" width="480" alt="The Export tab">
+
+### Send a case to the lab on WhatsApp
+
+Add your labs once, then press the WhatsApp button on a case. The Enhancer exports the case, opens the chat with the lab, and sends the order list and your comments, followed by the file. It works with the WhatsApp program and with WhatsApp Web.
+
+Each tooth has its own lines with the type, material, shade and implant. In the **Labs** tab you choose whether the order is written in Arabic or English.
+
+<img src="pictures/order-message.png" width="600" alt="The same made-up order in English and in Arabic">
+
+WhatsApp gives other programs no way to attach a file, so the Enhancer pastes and sends it for you. Leave the mouse and keyboard alone until it says the file is sent.
+
+### Health reports in Arabic, with your own design
+
+![Two pages of a report in English and Arabic](pictures/health-report.png)
+
+- English and Arabic together, Arabic only, or English only
+- Simple Egyptian Arabic that patients understand, and you can edit every line
+- Your own color, top picture and clinic logo
+- A clear color of its own for each finding, and a tooth with several findings shows all of them
+- Permanent teeth only in the tooth chart (baby teeth come back if a finding is already on one)
+- Arabic in the report you share with a link too (that web page's own headings stay in English)
+
+<img src="pictures/settings-health-report.png" width="480" alt="The Health report tab">
+
+### Change a case after you started it
+
+<img src="pictures/change-case-type.png" width="400" alt="The Change case type window">
+
+- Change the type of a case, for example from health report to restoration, even after scanning
+- Add a prescan or a scan body step later
+- The old scan is kept in a backup folder, and you can put it back
+
+### More options for your cases
+
+<img src="pictures/settings-cases.png" width="480" alt="The Cases tab">
+
+- Export health report cases
+- Keep the scan files of health report cases. The software normally deletes them after 7 days.
+- Compare plaque between two visits
+- Start an implant scan without selecting teeth
+- Open earlier scans without the scanner connected
+
+### Laptop and storage
+
+<img src="pictures/settings-laptop.png" width="480" alt="The Laptop tab">
+
+- Scan with less than 20 GB free on drive C. If the drive fills up during a scan, that scan can be lost.
+- Move the scanner data to another drive, and back. Every file is checked before the old copy is deleted.
+- Start a scan on battery, without the charger warning.
+- Show made-up laptop specs on the scan page and in the Diagnose Center. The scan page still works with your real graphics card.
+- Turn on Virtual Laptop Charger and Virtual Specs together with the software, if you have installed them. They show other values to the programs on your laptop, but add no real power or memory.
+
+## You need an approval code
+
+Anyone can download the setup program, but it only works on laptops that the owner approved.
+
+1. Install it and open it. It shows a **device code**.
+2. Send that code to the person who told you about Hi Scanner Enhancer.
+3. Paste the **approval code** you get back and press **Unlock**.
+
+You do this once for each laptop. Updates don't ask again. Without a code, your original scanner software opens as always.
+
+<img src="pictures/approval.png" width="480" alt="The approval screen with a device code">
+
+## How to install
+
+**The quick way:** close the scanner software, open **PowerShell** or **Terminal** from the Start menu, paste this line and press Enter.
+
+```powershell
+irm https://tinyurl.com/hi-enhancer | iex
+```
+
+It downloads the newest version from this page, checks that the file is complete, and starts the setup program. The same line also updates an older version. The short link opens [this script](install.ps1), which you can read first. If the short link ever stops working, use `irm https://github.com/ahmadadelz1/hi-scanner-enhancer/raw/main/install.ps1 | iex`.
+
+**Or by hand:**
+
+1. Download the setup program from the [latest release](https://github.com/ahmadadelz1/hi-scanner-enhancer/releases/latest).
+2. Close the scanner software.
+3. Run the setup program. Windows may warn you about an unknown publisher, because the program is not signed.
+4. Start the scanner software with the new desktop shortcut.
+
+To remove it, uninstall **Hi Scanner Enhancer** from the Windows settings. If you changed the type of a case or moved your data, read [README.txt](README.txt) first. It explains how to undo that.
+
+## Does it fit my software?
+
+This version was made for scanner software **2.1.26.1201**. The Version tab tells you if yours matches, and looks for updates.
+
+<img src="pictures/settings-version.png" width="480" alt="The Version tab">
+
+## Please read before you use it
+
+- **Try it on a test case first.** Most of it was tested in a simulation, not with every scanner and every type of case.
+- Back up your cases before you move the scanner data.
+- Health report scans are meant for diagnosis. Check the fit before you make a crown or an appliance from one.
+- This is an independent add-on. The maker of the scanner software did not make or approve it.
+
+The pictures on this page show made-up patients.
+
+## Rights
+
+Hi Scanner Enhancer is not open source. All rights reserved: please don't copy, change or share it without the owner's permission.
+
+It uses [Harmony](https://github.com/pardeike/Harmony) (MIT license, [text](licenses/0Harmony-LICENSE.txt)), [Noto Sans Arabic](https://fonts.google.com/noto/specimen/Noto+Sans+Arabic) (SIL Open Font License, [text](licenses/NotoSansArabic-LICENSE.txt)) and Roemer's UIAutomation-Interop (MIT license, text in [README.txt](README.txt)). Those parts keep their own licenses.
