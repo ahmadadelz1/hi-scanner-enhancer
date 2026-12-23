@@ -1,6 +1,6 @@
-HI SCANNER ENHANCER 1.0.21
-Made for scanner software version 2.1.26.1201. An independent add-on, not made or
-approved by the maker of the scanner software.
+HI SCANNER ENHANCER 1.0.24
+Tested with scanner software versions 2.1.26.1021 and 2.1.26.1201. Other versions can
+work too. An independent add-on, not made or approved by the maker of that software.
 
 INSTALL   Close the scanner software and run "Hi Scanner Enhancer Setup". Windows can
           warn about an unknown publisher, because the setup program is not signed.
@@ -133,11 +133,13 @@ LOOK      Language (15) is for the Enhancer windows.
           look once. This is on purpose, in case the new look was the problem.
           Tools on the left (off at first): swaps the sides of the scan page. The tools go
           to the left, the scanner preview and the instructions go to the right.
+          You can hide the remote support, notices, diagnostics and help icons at the top
+          of the main window. This works at once. Clear a check box to bring one back.
           You can choose your own splash picture and icon. The icon also shows at the top
           left of the software and of the scan page.
 
 HEALTH REPORT PDF
-          Choose the color, the picture at the top and the clinic logo in the
+          Choose the color, a picture or a gradient for the top, and the clinic logo in the
           Health report tab. Changes apply to the next report, no restart is needed.
           The logo saved in your clinic details is not changed.
           Choose English and Arabic, Arabic only, or English only. The Arabic is simple
@@ -183,8 +185,9 @@ STORAGE   Moves the scanner data (cases, scans, patient list) to the folder
           You can move the data back to drive C or to another drive in the same way.
           Use a drive that is always connected. A copy on another drive is not a backup.
 
-VERSION   Shows the version of the Enhancer and if it fits your scanner software. After
-          an update of the scanner software you are asked once before it starts.
+VERSION   Shows the version of the Enhancer and if it was tested with your version of the
+          scanner software. It starts with any version. A feature that doesn't fit is
+          left out and named here, and the rest works.
           Updates come from github.com/ahmadadelz1/hi-scanner-enhancer. Nothing is
           installed until you click. The check once a day can be switched off.
 

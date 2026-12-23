@@ -24,6 +24,7 @@ Hi Scanner Enhancer is a small add-on. You keep using the same scanner software,
 
 - Dark mode, also on the scan page, the tooth chart and the trim tool
 - Any accent color, from the color wheel or picked from your screen
+- Hide the icons you don't use at the top of the main window
 - Your own splash screen and icon
 - Larger or smaller windows, whatever scale Windows uses
 - The scan page tools on the left or on the right
@@ -53,7 +54,7 @@ WhatsApp gives other programs no way to attach a file, so the Enhancer pastes an
 
 - English and Arabic together, Arabic only, or English only
 - Simple Egyptian Arabic that patients understand, and you can edit every line
-- Your own color, top picture and clinic logo
+- Your own color, clinic logo, and a picture or a color gradient at the top, with examples that suit your color
 - A clear color of its own for each finding, and a tooth with several findings shows all of them
 - Permanent teeth only in the tooth chart (baby teeth come back if a finding is already on one)
 - Arabic in the report you share with a link too (that web page's own headings stay in English)
@@ -121,7 +122,7 @@ To remove it, uninstall **Hi Scanner Enhancer** from the Windows settings. If yo
 
 ## Does it fit my software?
 
-This version was made for scanner software **2.1.26.1201**. The Version tab tells you if yours matches, and looks for updates.
+This version was tested with scanner software **2.1.26.1021** and **2.1.26.1201**. It starts with other versions too, and leaves out a feature that doesn't fit. The Version tab tells you if yours was tested, and looks for updates.
 
 <img src="pictures/settings-version.png" width="480" alt="The Version tab">
 
