@@ -1,4 +1,4 @@
-HI SCANNER ENHANCER 1.0.24
+HI SCANNER ENHANCER 1.0.25
 Tested with scanner software versions 2.1.26.1021 and 2.1.26.1201. Other versions can
 work too. An independent add-on, not made or approved by the maker of that software.
 
