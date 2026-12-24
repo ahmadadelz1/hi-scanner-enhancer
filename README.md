@@ -18,6 +18,10 @@ Hi Scanner Enhancer is a small add-on. You keep using the same scanner software,
 
 ## What can it do?
 
+This tour is also inside the app:
+
+![A tour of the features](pictures/tour.gif)
+
 ### Make it look the way you like
 
 <img src="pictures/settings-look.png" width="480" alt="The Look tab"> <img src="pictures/color-wheel.png" width="200" alt="The color wheel">
@@ -89,15 +93,19 @@ WhatsApp gives other programs no way to attach a file, so the Enhancer pastes an
 - Show made-up laptop specs on the scan page and in the Diagnose Center. The scan page still works with your real graphics card.
 - Turn on Virtual Laptop Charger and Virtual Specs together with the software, if you have installed them. They show other values to the programs on your laptop, but add no real power or memory.
 
-## You need an approval code
+## Free for 14 days, then with a code
 
-Anyone can download the setup program, but it only works on laptops that the owner approved.
+The free trial starts the first time you open it on a laptop. The days left are shown beside the gear.
 
-1. Install it and open it. It shows a **device code**.
+To keep using it after the trial:
+
+1. Open it. It shows a **device code**.
 2. Send that code to the person who told you about Hi Scanner Enhancer.
 3. Paste the **approval code** you get back and press **Unlock**.
 
-You do this once for each laptop. Updates don't ask again. Without a code, your original scanner software opens as always.
+A code belongs to one laptop, and updates keep it. Without a code, your original scanner software opens as always, and its desktop icon comes back.
+
+To count the days, it asks google.com, microsoft.com or github.com for the date when there is internet. Nothing about you or your patients is sent.
 
 <img src="pictures/approval.png" width="480" alt="The approval screen with a device code">
 

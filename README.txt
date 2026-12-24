@@ -1,4 +1,4 @@
-HI SCANNER ENHANCER 1.0.25
+HI SCANNER ENHANCER 1.0.27
 Tested with scanner software versions 2.1.26.1021 and 2.1.26.1201. Other versions can
 work too. An independent add-on, not made or approved by the maker of that software.
 
@@ -9,16 +9,26 @@ INSTALL   Close the scanner software and run "Hi Scanner Enhancer Setup". Window
           software makes its shortcut again, that one is put away at the next start.
           The Start menu and pinned icons still open the original software.
 
-APPROVAL  The Enhancer works on laptops that its owner approved. The first time you start
-          it, it shows a device code. Send that code to the person who gave you the
-          Enhancer, and paste the approval code you get back. This is asked once: updates
-          keep it. The code works on that laptop only, and can have an end date.
-          Without a code, the original scanner software opens as always.
+APPROVAL  The first start on a laptop begins a free trial of 14 days. The time that is left
+          shows beside the gear and in the Version tab. After the trial, send the device
+          code to the person who gave you the Enhancer and paste the approval code you get
+          back. That code works on that laptop only, and can have an end date. A master key
+          gives 30 days, once on each laptop. Updates keep all of this.
+          When the time ends, nothing is closed while you work. The original desktop icon
+          comes back, and from the next start the original scanner software opens unless
+          you enter a new code.
+          To count the time, the Enhancer asks google.com, microsoft.com or github.com for
+          the date when there is internet. It keeps the trial and used keys beside the
+          program and in the registry (HKLM\SOFTWARE\Hi Scanner Enhancer), also after
+          uninstalling. Nothing about you or your patients is sent.
 
 SETTINGS  Click the gear with the colored plus at the top of the start page, or press
           Ctrl+Shift+E on any page. After you save, you can restart the
           scanner software right away or keep editing. Some changes only apply after a
           restart.
+
+TOUR      A tour with moving pictures opens once after the first start. To see it again, open
+          the settings and press "Take the tour".
 
 QUICK EXPORT
           On a case page, click "Quick export", left of the app's own Export button
