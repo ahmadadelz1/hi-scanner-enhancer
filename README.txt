@@ -1,4 +1,4 @@
-HI SCANNER ENHANCER 1.0.30
+HI SCANNER ENHANCER 1.0.34
 Tested with scanner software versions 2.1.26.1021 and 2.1.26.1201. Other versions can
 work too. An independent add-on, not made or approved by the maker of that software.
 
@@ -13,7 +13,9 @@ APPROVAL  The first start on a laptop begins a free trial of 14 days. The time t
           shows beside the gear and in the Version tab. After the trial, send the device
           code to the person who gave you the Enhancer and paste the approval code you get
           back. That code works on that laptop only, and can have an end date. A master key
-          gives 30 days, once on each laptop. Updates keep all of this.
+          gives 30 days, once on each laptop. Updates keep all of this. The code is stored
+          encrypted for this laptop. With a code that has no end date, the Version tab no
+          longer shows the device code or asks for a code.
           When the time ends, nothing is closed while you work. The original desktop icon
           comes back, and from the next start the original scanner software opens unless
           you enter a new code.
@@ -109,12 +111,12 @@ CASES TAB Keep the scan files of health report cases: the software deletes them 
           Plaque comparison: shows the software's own button on dental plaque cases.
           Implant without teeth: you can start the scan with no teeth selected, and
           both arches get a scan body step.
-          Scan body steps in new restoration cases (off at first): the scan page opens
+          Scan body steps in new restoration cases: the scan page opens
           these cases like an implant scan, because it has no scan body steps in
           restoration scans. Add the steps you need from its "..." menu. The case stays
           a restoration case, but the names of its scan files say implant. Restoration
           cases that were already scanned don't change.
-          Scan page without the scanner (off at first): when no scanner is found, the scan
+          Scan page without the scanner: when no scanner is found, the scan
           page opens anyway, without a question, to look at and edit earlier scans. You can't scan this
           way. If you connect the scanner, the scan page closes and you open it again.
 
@@ -146,7 +148,8 @@ LOOK      Language (15) is for the Enhancer windows.
           Tools on the left (off at first): swaps the sides of the scan page. The tools go
           to the left, the scanner preview and the instructions go to the right.
           You can hide the remote support, notices, diagnostics and help icons at the top
-          of the main window. This works at once. Clear a check box to bring one back.
+          of the main window. This works at once. Clear a check box to bring one back. On a
+          new installation all of them are hidden except diagnostics.
           You can choose your own splash picture and icon. The icon also shows at the top
           left of the software and of the scan page.
 
@@ -156,7 +159,8 @@ HEALTH REPORT PDF
           The logo saved in your clinic details is not changed.
           The page after Generate Report leaves out the patient's age and gender. A check box
           brings them back. The PDF never prints them.
-          Five languages: English, Formal Arabic, Egyptian Arabic, German and Russian.
+          15 languages: English, Formal Arabic, Egyptian Arabic, German, Russian, Spanish,
+          French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi.
           Tick one or more in the Health report tab. To change them for one report, use the
           check boxes at the top of the page that opens after Generate Report. That choice
           counts for this case until the software is closed.
@@ -172,7 +176,8 @@ HEALTH REPORT PDF
           in English.
           Please read the wording once before giving a report to a patient.
 
-LAPTOP    These three options are off until you turn them on.
+LAPTOP    On a new installation these three options are on. Clear a check box to turn one
+          off. An update keeps the choices you saved before.
           Free space: allows scanning with less than 20 GB free on drive C. It still
           stops below the limit you choose (5 GB at first). If the drive fills up
           during a scan, that scan can be lost.

@@ -12,7 +12,7 @@ Hi Scanner Enhancer is a small add-on. You keep using the same scanner software,
 
 - It does **not** change the scanner software's own files.
 - You can uninstall it at any time. The original desktop shortcut comes back.
-- You choose what to turn on. Open the settings with the gear and colored plus at the top of the start page.
+- You choose what is on. Open the settings with the gear and colored plus at the top of the start page.
 
 ![The gear with the colored plus on the start page](pictures/start-page-gear.png)
 
@@ -52,14 +52,14 @@ Each tooth has its own lines with the type, material, shade and implant. In the 
 
 WhatsApp gives other programs no way to attach a file, so the Enhancer pastes and sends it for you. Leave the mouse and keyboard alone until it says the file is sent.
 
-### Health reports in five languages, with your own design
+### Health reports in 15 languages, with your own design
 
 ![Two pages of a report in English and Arabic](pictures/health-report.png)
 
-- English, Formal Arabic, Egyptian Arabic, German and Russian, one or several in the same report
+- English, Formal Arabic, Egyptian Arabic, German, Russian, Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi, one or several in the same report
 - Check boxes on the report page change the languages for one report
 - The finding cards inside the app have their own language, separate from the report
-- Simple wording that patients understand. You can edit every line, except the English
+- Simple wording that patients understand. You can edit every line
 - The patient's age and gender are left out on the report page, unless you want them
 - Your own color, clinic logo, and a picture or a color gradient at the top, with examples that suit your color
 - A clear color of its own for each finding, and a tooth with several findings shows all of them
@@ -96,6 +96,8 @@ WhatsApp gives other programs no way to attach a file, so the Enhancer pastes an
 - Show made-up laptop specs on the scan page and in the Diagnose Center. The scan page still works with your real graphics card.
 - Turn on Virtual Laptop Charger and Virtual Specs together with the software, if you have installed them. They show other values to the programs on your laptop, but add no real power or memory.
 
+On a new installation, scanning with little free space, scanning on battery and the made-up laptop specs are already on. Look at the Laptop tab first, and turn off what you don't want.
+
 ## Free for 14 days, then with a code
 
 The free trial starts the first time you open it on a laptop. The days left are shown beside the gear.
@@ -104,9 +106,9 @@ To keep using it after the trial:
 
 1. Open it. It shows a **device code**.
 2. Send that code to the person who told you about Hi Scanner Enhancer.
-3. Paste the **approval code** you get back and press **Unlock**.
+3. Copy the **approval code** you get back and press **Paste and unlock**.
 
-A code belongs to one laptop, and updates keep it. Without a code, your original scanner software opens as always, and its desktop icon comes back.
+A code belongs to one laptop, is stored encrypted, and stays after updates. Without a code, your original scanner software opens as always, and its desktop icon comes back.
 
 To count the days, it asks google.com, microsoft.com or github.com for the date when there is internet. Nothing about you or your patients is sent.
 
