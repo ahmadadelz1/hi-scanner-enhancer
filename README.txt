@@ -1,4 +1,4 @@
-HI SCANNER ENHANCER 1.0.27
+HI SCANNER ENHANCER 1.0.30
 Tested with scanner software versions 2.1.26.1021 and 2.1.26.1201. Other versions can
 work too. An independent add-on, not made or approved by the maker of that software.
 
@@ -127,10 +127,12 @@ FILE NAMES (Export tab)
 
 LOOK      Language (15) is for the Enhancer windows.
           The case code at the top of the case cards is hidden. A check box shows it again.
-          "Language of the scanner software" puts the software itself in Arabic, either
-          Fusha or Egyptian: the main software, the scan page and the small 3D tools.
+          "Language of the scanner software" chooses the language of the software itself:
+          English, Arabic (Fusha or Egyptian), German or Russian. Arabic covers the main
+          software, the scan page and the small 3D tools. German covers the main software
+          and the scan page, Russian the main software only. The rest stays in English.
           "Original" goes back to the software's own language. Restart to apply it.
-          These stay in English: brand and material names, and the intraoral camera tool.
+          In Arabic, these stay in English: brand and material names, and the intraoral camera tool.
           Printed reports keep the language you chose in the Health report tab.
           Dark mode and accent color, now also on the tooth charts and the scan page.
           "Color wheel..." or the colored square next to the color code opens a color
@@ -152,12 +154,18 @@ HEALTH REPORT PDF
           Choose the color, a picture or a gradient for the top, and the clinic logo in the
           Health report tab. Changes apply to the next report, no restart is needed.
           The logo saved in your clinic details is not changed.
-          Choose English and Arabic, Arabic only, or English only. The Arabic is simple
-          Egyptian Arabic. The app itself stays in English. Text you typed or changed yourself is
-          printed as you wrote it. The Arabic uses Google's Noto Sans Arabic font,
-          from the fonts folder. It is not installed in Windows. "Edit the Arabic text..."
-          opens the wording (arabic-report.txt), so you can correct any line.
-          The diagnosis page shows the findings in Arabic too. The case keeps the
+          The page after Generate Report leaves out the patient's age and gender. A check box
+          brings them back. The PDF never prints them.
+          Five languages: English, Formal Arabic, Egyptian Arabic, German and Russian.
+          Tick one or more in the Health report tab. To change them for one report, use the
+          check boxes at the top of the page that opens after Generate Report. That choice
+          counts for this case until the software is closed.
+          Text you typed or changed yourself is printed as you wrote it.
+          The Arabic uses Google's Noto Sans Arabic font, from the fonts folder. It is not
+          installed in Windows. The buttons under "Edit the wording of the report" open
+          the text of a language, so you can correct any line.
+          The finding cards on the case page have their own language: choose it above the
+          cards. It stays for every case, and changes neither the report nor the software. The case keeps the
           scanner software's own wording; text you change is saved as you write it.
           "Quick sharing" sends the summary and the findings in the same languages.
           The headings of that web page belong to the manufacturer's website and stay

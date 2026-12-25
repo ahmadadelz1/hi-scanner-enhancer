@@ -32,7 +32,7 @@ This tour is also inside the app:
 - Your own splash screen and icon
 - Larger or smaller windows, whatever scale Windows uses
 - The scan page tools on the left or on the right
-- The whole software in Arabic: Fusha or Egyptian
+- The whole software in Arabic (Fusha or Egyptian), or the main software in English, German or Russian
 
 ### Export with one click
 
@@ -52,16 +52,19 @@ Each tooth has its own lines with the type, material, shade and implant. In the 
 
 WhatsApp gives other programs no way to attach a file, so the Enhancer pastes and sends it for you. Leave the mouse and keyboard alone until it says the file is sent.
 
-### Health reports in Arabic, with your own design
+### Health reports in five languages, with your own design
 
 ![Two pages of a report in English and Arabic](pictures/health-report.png)
 
-- English and Arabic together, Arabic only, or English only
-- Simple Egyptian Arabic that patients understand, and you can edit every line
+- English, Formal Arabic, Egyptian Arabic, German and Russian, one or several in the same report
+- Check boxes on the report page change the languages for one report
+- The finding cards inside the app have their own language, separate from the report
+- Simple wording that patients understand. You can edit every line, except the English
+- The patient's age and gender are left out on the report page, unless you want them
 - Your own color, clinic logo, and a picture or a color gradient at the top, with examples that suit your color
 - A clear color of its own for each finding, and a tooth with several findings shows all of them
 - Permanent teeth only in the tooth chart (baby teeth come back if a finding is already on one)
-- Arabic in the report you share with a link too (that web page's own headings stay in English)
+- The same languages in the report you share with a link (that web page's own headings stay in English)
 
 <img src="pictures/settings-health-report.png" width="480" alt="The Health report tab">
 
