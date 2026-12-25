@@ -1,8 +1,9 @@
-HI SCANNER ENHANCER 1.0.34
+HI SCANNER ENHANCER 1.0.35
 Tested with scanner software versions 2.1.26.1021 and 2.1.26.1201. Other versions can
 work too. An independent add-on, not made or approved by the maker of that software.
 
-INSTALL   Close the scanner software and run "Hi Scanner Enhancer Setup". Windows can
+INSTALL   Save your work and run "Hi Scanner Enhancer Setup". If the scanner software is
+          open, the setup asks you first and then closes it. Windows can
           warn about an unknown publisher, because the setup program is not signed.
           Your original desktop shortcut is put away, and one new shortcut starts the
           scanner software together with the Enhancer. If an update of the scanner
@@ -212,7 +213,9 @@ VERSION   Shows the version of the Enhancer and if it was tested with your versi
           scanner software. It starts with any version. A feature that doesn't fit is
           left out and named here, and the rest works.
           Updates come from github.com/ahmadadelz1/hi-scanner-enhancer. Nothing is
-          installed until you click. The check once a day can be switched off.
+          installed until you press Install. While the software is open, new versions are
+          downloaded in the background. That can be switched off. After an update,
+          "What's new" shows what you get, in 15 languages. The button here opens it again.
 
 UNDO      1. Close the software. If you moved the scanner data and want it back on
              drive C, do that first (Storage). It also works if you leave it.

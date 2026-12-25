@@ -29,7 +29,7 @@
             throw 'The download was damaged and was not installed. Try again.'
         }
 
-        Write-Host 'Close the scanner software, then press Yes when Windows asks for permission.'
+        Write-Host 'Save your work in the scanner software, then press Yes when Windows asks for permission.'
         $setup = Start-Process -FilePath $file -Wait -PassThru
         if ($setup.ExitCode -eq 0) { Write-Host 'Done. Start it with the new shortcut on the desktop.' -ForegroundColor Green }
         else { Write-Host 'The setup was closed before it finished. Nothing more was done.' -ForegroundColor Yellow }

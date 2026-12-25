@@ -116,7 +116,7 @@ To count the days, it asks google.com, microsoft.com or github.com for the date 
 
 ## How to install
 
-**The quick way:** close the scanner software, open **PowerShell** or **Terminal** from the Start menu, paste this line and press Enter.
+**The quick way:** save your work in the scanner software, open **PowerShell** or **Terminal** from the Start menu, paste this line and press Enter.
 
 ```powershell
 irm https://tinyurl.com/hi-enhancer | iex
@@ -127,11 +127,19 @@ It downloads the newest version from this page, checks that the file is complete
 **Or by hand:**
 
 1. Download the setup program from the [latest release](https://github.com/ahmadadelz1/hi-scanner-enhancer/releases/latest).
-2. Close the scanner software.
+2. Save your work in the scanner software. If it is still open, the setup asks you before it closes it.
 3. Run the setup program. Windows may warn you about an unknown publisher, because the program is not signed.
 4. Start the scanner software with the new desktop shortcut.
 
-To remove it, uninstall **Hi Scanner Enhancer** from the Windows settings. If you changed the type of a case or moved your data, read [README.txt](README.txt) first. It explains how to undo that.
+## Updates
+
+From version 1.0.35, new versions download in the background while you work. Press **Install** when it suits you, and the software closes, updates and opens again. After each update, **What's new** shows what you get, with pictures and in 15 languages.
+
+<img src="pictures/whats-new.png" width="560" alt="The What's new window">
+
+## How to remove it
+
+Uninstall **Hi Scanner Enhancer** from the Windows settings. If you changed the type of a case or moved your data, read [README.txt](README.txt) first. It explains how to undo that.
 
 ## Does it fit my software?
 
