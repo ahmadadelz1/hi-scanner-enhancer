@@ -85,6 +85,12 @@ CHANGE CASE TYPE
           orthodontics or denture, and back, also after it was scanned.
           - Keep the current scan: the 3D models stay in the case and can be exported.
             The scan page still opens the case as the type it was scanned with.
+            A restoration or implant scan that is a health report now has no automatic
+            diagnosis. A test option in the Cases tab, off at first, offers to look for
+            findings on a copy when you open its scan page. It may not work. Press Next until the finished model
+            shows, then close the page. The findings are added to the case and the copy
+            is deleted. Findings added by hand stay. Check every finding yourself. No
+            findings does not mean that the teeth are healthy.
           - Start a new scan: the old scan is moved to a backup folder
             beside it, with the old type and the time in its name. The old models stay
             visible until the new scan is made.
@@ -160,8 +166,8 @@ HEALTH REPORT PDF
           The logo saved in your clinic details is not changed.
           The page after Generate Report leaves out the patient's age and gender. A check box
           brings them back. The PDF never prints them.
-          15 languages: English, Formal Arabic, Egyptian Arabic, German, Russian, Spanish,
-          French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi.
+          16 languages: English, Formal Arabic, Egyptian Arabic, Gulf Arabic, German, Russian,
+          Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi.
           Tick one or more in the Health report tab. To change them for one report, use the
           check boxes at the top of the page that opens after Generate Report. That choice
           counts for this case until the software is closed.

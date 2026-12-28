@@ -52,11 +52,11 @@ Each tooth has its own lines with the type, material, shade and implant. In the 
 
 WhatsApp gives other programs no way to attach a file, so the Enhancer pastes and sends it for you. Leave the mouse and keyboard alone until it says the file is sent.
 
-### Health reports in 15 languages, with your own design
+### Health reports in 16 languages, with your own design
 
 ![Two pages of a report in English and Arabic](pictures/health-report.png)
 
-- English, Formal Arabic, Egyptian Arabic, German, Russian, Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi, one or several in the same report
+- English, Formal Arabic, Egyptian Arabic, Gulf Arabic, German, Russian, Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi, one or several in the same report
 - Check boxes on the report page change the languages for one report
 - The finding cards inside the app have their own language, separate from the report
 - Simple wording that patients understand. You can edit every line
