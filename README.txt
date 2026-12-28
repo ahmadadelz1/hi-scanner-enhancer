@@ -166,7 +166,7 @@ HEALTH REPORT PDF
           The logo saved in your clinic details is not changed.
           The page after Generate Report leaves out the patient's age and gender. A check box
           brings them back. The PDF never prints them.
-          16 languages: English, Formal Arabic, Egyptian Arabic, Gulf Arabic, German, Russian,
+          18 languages: English, Formal, Egyptian, Gulf, Shami and Lebanese Arabic, German, Russian,
           Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi.
           Tick one or more in the Health report tab. To change them for one report, use the
           check boxes at the top of the page that opens after Generate Report. That choice
@@ -195,9 +195,10 @@ LAPTOP    On a new installation these three options are on. Clear a check box to
           switches them on while Hi Scanner Enhancer is open. They must be installed in
           their usual folders under C:\Program Files. Virtual Specs always shows 64 GB
           of memory and an NVIDIA GeForce RTX 4060 (8 GB) while Hi Scanner Enhancer is open.
-          The Diagnose Center shows these values too, and the scan page shows the
-          card's name. Those two work even if Virtual Specs is not installed. The scan
-          page still works with the real card.
+          The Diagnose Center and the scan page get these values from the Enhancer
+          itself, so they work even if Virtual Specs is not installed. The scan page also
+          no longer refuses a card with too little memory. It still works with the real
+          card, so on a weak card a scan can be slow or stop. An NVIDIA card is needed.
           Every program on the laptop sees them while they are on. They do not add
           real power, memory or graphics speed, so a scan can still slow down or stop,
           and the battery can still run out.

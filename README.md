@@ -52,11 +52,11 @@ Each tooth has its own lines with the type, material, shade and implant. In the 
 
 WhatsApp gives other programs no way to attach a file, so the Enhancer pastes and sends it for you. Leave the mouse and keyboard alone until it says the file is sent.
 
-### Health reports in 16 languages, with your own design
+### Health reports in 18 languages, with your own design
 
 ![Two pages of a report in English and Arabic](pictures/health-report.png)
 
-- English, Formal Arabic, Egyptian Arabic, Gulf Arabic, German, Russian, Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi, one or several in the same report
+- English, Formal Arabic, Egyptian Arabic, Gulf Arabic, Shami Arabic, Lebanese Arabic, German, Russian, Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi, one or several in the same report
 - Check boxes on the report page change the languages for one report
 - The finding cards inside the app have their own language: pick one of your chosen languages above the cards
 - Simple wording that patients understand. You can edit every line
@@ -93,7 +93,7 @@ WhatsApp gives other programs no way to attach a file, so the Enhancer pastes an
 - Scan with less than 20 GB free on drive C. If the drive fills up during a scan, that scan can be lost.
 - Move the scanner data to another drive, and back. Every file is checked before the old copy is deleted.
 - Start a scan on battery, without the charger warning.
-- Show made-up laptop specs on the scan page and in the Diagnose Center. The scan page still works with your real graphics card.
+- Show made-up laptop specs on the scan page and in the Diagnose Center, and scan with a graphics card that has less memory than the software asks for. The scan page still works with your real NVIDIA card, so a weak one can be slow or stop.
 - Turn on Virtual Laptop Charger and Virtual Specs together with the software, if you have installed them. They show other values to the programs on your laptop, but add no real power or memory.
 
 On a new installation, scanning with little free space, scanning on battery and the made-up laptop specs are already on. Look at the Laptop tab first, and turn off what you don't want.
