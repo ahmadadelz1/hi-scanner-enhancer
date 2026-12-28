@@ -21,9 +21,8 @@ APPROVAL  The first start on a laptop begins a free trial of 14 days. The time t
           comes back, and from the next start the original scanner software opens unless
           you enter a new code.
           To count the time, the Enhancer asks google.com, microsoft.com or github.com for
-          the date when there is internet. It keeps the trial and used keys beside the
-          program and in the registry (HKLM\SOFTWARE\Hi Scanner Enhancer), also after
-          uninstalling. Nothing about you or your patients is sent.
+          the date when there is internet. A small encrypted record of the trial and used
+          keys stays on the laptop, also after uninstalling. Nothing about you or your patients is sent.
 
 SETTINGS  Click the gear with the colored plus at the top of the start page, or press
           Ctrl+Shift+E on any page. After you save, you can restart the
