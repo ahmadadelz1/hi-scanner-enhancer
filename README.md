@@ -58,7 +58,7 @@ WhatsApp gives other programs no way to attach a file, so the Enhancer pastes an
 
 - English, Formal Arabic, Egyptian Arabic, Gulf Arabic, German, Russian, Spanish, French, Portuguese, Italian, Turkish, Indonesian, Chinese, Japanese, Korean and Hindi, one or several in the same report
 - Check boxes on the report page change the languages for one report
-- The finding cards inside the app have their own language, separate from the report
+- The finding cards inside the app have their own language: pick one of your chosen languages above the cards
 - Simple wording that patients understand. You can edit every line
 - The patient's age and gender are left out on the report page, unless you want them
 - Your own color, clinic logo, and a picture or a color gradient at the top, with examples that suit your color

@@ -135,6 +135,7 @@ FILE NAMES (Export tab)
           If the name already exists, _2 is added.
 
 LOOK      Language (15) is for the Enhancer windows.
+          The Enhancer windows are dark too when dark mode is on.
           The case code at the top of the case cards is hidden. A check box shows it again.
           "Language of the scanner software" chooses the language of the software itself:
           English, Arabic (Fusha or Egyptian), German or Russian. Arabic covers the main
@@ -176,7 +177,7 @@ HEALTH REPORT PDF
           installed in Windows. The buttons under "Edit the wording of the report" open
           the text of a language, so you can correct any line.
           The finding cards on the case page have their own language: choose it above the
-          cards. It stays for every case, and changes neither the report nor the software. The case keeps the
+          cards. The bar has the languages ticked in the Health report tab. The choice stays for every case, and changes neither the report nor the software. The case keeps the
           scanner software's own wording; text you change is saved as you write it.
           "Quick sharing" sends the summary and the findings in the same languages.
           The headings of that web page belong to the manufacturer's website and stay
