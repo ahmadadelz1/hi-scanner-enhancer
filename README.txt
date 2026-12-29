@@ -141,10 +141,10 @@ LOOK      Language (15) is for the Enhancer windows.
           specified. The birth date, phone, email, address and note are hidden there. The birth date is saved as the day of the visit. Editing a
           patient shows every field. The check box turns it off.
           "Language of the scanner software" chooses the language of the software itself:
-          English or Arabic (Formal, Egyptian, Shami, Gulf or Lebanese). Arabic covers the
-          main software, the scan page and the small 3D tools. For the software's own
-          languages, such as German or Russian, pick them in the software's settings.
-          "Original" goes back to the software's own language. Restart to apply it.
+          "Original", or Arabic (Formal, Egyptian, Shami, Gulf or Lebanese). Original is the
+          language chosen in the software's own settings, such as English, German or Russian.
+          Arabic covers the main software, the scan page and the small 3D tools. Restart to
+          apply it.
           In Arabic, these stay in English: brand and material names, and the intraoral camera tool.
           Printed reports keep the language you chose in the Health report tab.
           Dark mode and accent color, now also on the tooth charts and the scan page.
