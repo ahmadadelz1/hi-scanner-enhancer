@@ -140,6 +140,8 @@ LOOK      Language (15) is for the Enhancer windows.
           and a new patient asks only for name and card number. Gender is saved as not
           specified. The birth date, phone, email, address and note are hidden there. The birth date is saved as the day of the visit. Editing a
           patient shows every field. The check box turns it off.
+          In the patient list, names and dates are bigger, and each name has a line under it
+          in the accent color.
           "Language of the scanner software" chooses the language of the software itself:
           "Original", or Arabic (Formal, Egyptian, Shami, Gulf or Lebanese). Original is the
           language chosen in the software's own settings, such as English, German or Russian.
