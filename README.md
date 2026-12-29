@@ -32,7 +32,7 @@ This tour is also inside the app:
 - A splash screen and icon of its own, or yours. The scanner software's icon stays as Old Scanner Launcher
 - Larger or smaller windows, whatever scale Windows uses
 - The scan page tools on the left or on the right
-- The whole software in Arabic (Fusha or Egyptian), or the main software in English, German or Russian
+- The whole software in Formal, Egyptian, Shami, Gulf or Lebanese Arabic
 
 ### Export with one click
 
