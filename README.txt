@@ -137,9 +137,10 @@ LOOK      Language (15) is for the Enhancer windows.
           The Enhancer windows are dark too when dark mode is on.
           The case code at the top of the case cards is hidden. A check box shows it again.
           Simpler patient management is on: no ages or man and woman pictures beside patients,
-          and a new patient asks only for name and card number. Gender is saved as not
-          specified. The birth date, phone, email, address and note are hidden there. The birth date is saved as the day of the visit. Editing a
-          patient shows every field. The check box turns it off.
+          and the new and edit patient windows ask only for name and card number. A new
+          patient's gender is saved as not specified. The hidden fields (gender, birth date,
+          phone, email, address and note) keep what was saved in them. The birth date is saved as the
+          day of the visit. The check box turns it off.
           In the patient list, names and dates are bigger, and each name has a line under it
           in the accent color.
           "Language of the scanner software" chooses the language of the software itself:
