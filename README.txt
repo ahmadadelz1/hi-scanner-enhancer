@@ -5,7 +5,7 @@ work too. An independent add-on, not made or approved by the maker of that softw
 INSTALL   Save your work and run "Hi Scanner Enhancer Setup". If the scanner software is
           open, the setup asks you first and then closes it. Windows can
           warn about an unknown publisher, because the setup program is not signed.
-          Your original desktop shortcut is put away, and one new shortcut starts the
+          Your original desktop shortcut is renamed Old Scanner Launcher, and one new shortcut starts the
           scanner software together with the Enhancer. If an update of the scanner
           software makes its shortcut again, that one is put away at the next start.
           The Start menu and pinned icons still open the original software.
@@ -157,8 +157,9 @@ LOOK      Language (15) is for the Enhancer windows.
           You can hide the remote support, notices, diagnostics and help icons at the top
           of the main window. This works at once. Clear a check box to bring one back. On a
           new installation all of them are hidden except diagnostics.
-          You can choose your own splash picture and icon. The icon also shows at the top
-          left of the software and of the scan page.
+          The Enhancer comes with its own splash screen and icon. You can choose your own,
+          or go back to the scanner software's. The icon also shows at the top left of the
+          software and of the scan page.
 
 HEALTH REPORT PDF
           Choose the color, a picture or a gradient for the top, and the clinic logo in the

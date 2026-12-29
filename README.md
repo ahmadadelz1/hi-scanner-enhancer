@@ -29,7 +29,7 @@ This tour is also inside the app:
 - Dark mode, also on the scan page, the tooth chart and the trim tool
 - Any accent color, from the color wheel or picked from your screen
 - Hide the icons you don't use at the top of the main window
-- Your own splash screen and icon
+- A splash screen and icon of its own, or yours. The scanner software's icon stays as Old Scanner Launcher
 - Larger or smaller windows, whatever scale Windows uses
 - The scan page tools on the left or on the right
 - The whole software in Arabic (Fusha or Egyptian), or the main software in English, German or Russian
