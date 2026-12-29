@@ -221,6 +221,8 @@ STORAGE   Moves the scanner data (cases, scans, patient list) to the folder
           The software closes, a window shows each step, and the software starts again.
           Every file is copied and compared before the old folder is deleted. If a file
           can't be copied, or you press Stop, everything stays where it was.
+          Before the move, the scanner software is closed, also what it left running in the
+          background. If the move fails, your data stays where it was, and Retry tries again.
           You can move the data back to drive C or to another drive in the same way.
           Use a drive that is always connected. A copy on another drive is not a backup.
 
