@@ -136,6 +136,10 @@ FILE NAMES (Export tab)
 LOOK      Language (15) is for the Enhancer windows.
           The Enhancer windows are dark too when dark mode is on.
           The case code at the top of the case cards is hidden. A check box shows it again.
+          Simpler patient management is on: no ages beside patients, and a new patient asks
+          only for name and gender. The patient code, birth date, phone, email, address and
+          note are hidden there. The birth date is saved as the day of the visit. Editing a
+          patient shows every field. The check box turns it off.
           "Language of the scanner software" chooses the language of the software itself:
           English or Arabic (Formal, Egyptian, Shami, Gulf or Lebanese). Arabic covers the
           main software, the scan page and the small 3D tools. For the software's own
