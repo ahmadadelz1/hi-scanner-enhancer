@@ -14,7 +14,9 @@ APPROVAL  The first start on a laptop begins a free trial of 14 days. The time t
           shows beside the gear and in the Version tab. After the trial, send the device
           code to the person who gave you the Enhancer and paste the approval code you get
           back. That code works on that laptop only, and can have an end date. A master key
-          gives 30 days, once on each laptop. Updates keep all of this. The code is stored
+          gives 30 days, once on each laptop. Updates keep all of this. "Ask for a code on
+          WhatsApp", at the start window and in the Version tab, opens a chat with the device
+          code already written. A code that was made for another device is pointed out. The code is stored
           encrypted for this laptop. With a code that has no end date, the Version tab no
           longer shows the device code or asks for a code.
           When the time ends, nothing is closed while you work. The original desktop icon
